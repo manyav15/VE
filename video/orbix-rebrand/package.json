@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "start": "remotion preview",
-    "build": "remotion render OrbixRebrand out/orbix-rebrand-video.mp4 --codec=h264 --crf=16"
+    "build": "remotion render OrbixRebrand out/orbix-rebrand-video.mp4 --codec=h264 --crf=16",
+    "build:club-reel": "remotion render OrbixClubReel ../exported/orbix-club-reel-9x16.mp4 --codec=h264 --crf=18"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",
